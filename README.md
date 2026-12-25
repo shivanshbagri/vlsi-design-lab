@@ -2,7 +2,7 @@
 
 Two small SystemVerilog designs explore the same question. How do you turn a stream of sensor readings into a reliable summary when the reader can stall?
 
-[Processor](rtl/rv32_sensor.sv) · [Averaging FIFO](rtl/field_queue.sv) · [Verification notes](docs/verification.md) · [Academic projects](docs/projects.md) · [GitHub profile](https://github.com/shivanshbagri8878-coder)
+[Processor](rtl/rv32_sensor.sv) · [Averaging FIFO](rtl/field_queue.sv) · [Verification notes](docs/verification.md) · [Academic projects](docs/projects.md) · [GitHub profile](https://github.com/shivanshbagri)
 
 ## Run the simulations
 
