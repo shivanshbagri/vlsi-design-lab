@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 354" width="920" height="354" role="img" aria-label="Field queue timing from simulation"><rect width="920" height="354" rx="15" fill="#072e28"/>
+<g font-family="monospace" font-size="16" fill="#fff7df"><text x="24" y="31" font-weight="bold">FIFO at capacity</text><text x="888" y="31" text-anchor="end" fill="#ffce70">Time (ns)</text>
+<path d="M184 72 V338" stroke="#21504a"/><text x="184" y="59" font-size="14" text-anchor="middle">180</text>
+<path d="M254 72 V338" stroke="#21504a"/><text x="254" y="59" font-size="14" text-anchor="middle">190</text>
+<path d="M324 72 V338" stroke="#21504a"/><text x="324" y="59" font-size="14" text-anchor="middle">200</text>
+<path d="M394 72 V338" stroke="#21504a"/><text x="394" y="59" font-size="14" text-anchor="middle">210</text>
+<path d="M464 72 V338" stroke="#21504a"/><text x="464" y="59" font-size="14" text-anchor="middle">220</text>
+<path d="M534 72 V338" stroke="#21504a"/><text x="534" y="59" font-size="14" text-anchor="middle">230</text>
+<path d="M604 72 V338" stroke="#21504a"/><text x="604" y="59" font-size="14" text-anchor="middle">240</text>
+<path d="M674 72 V338" stroke="#21504a"/><text x="674" y="59" font-size="14" text-anchor="middle">250</text>
+<path d="M744 72 V338" stroke="#21504a"/><text x="744" y="59" font-size="14" text-anchor="middle">260</text>
+<path d="M814 72 V338" stroke="#21504a"/><text x="814" y="59" font-size="14" text-anchor="middle">270</text>
+<path d="M884 72 V338" stroke="#21504a"/><text x="884" y="59" font-size="14" text-anchor="middle">280</text>
+<text x="24" y="97">clk</text><path d="M184 101 H219 V83 H254 V101 H289 V83 H324 V101 H359 V83 H394 V101 H429 V83 H464 V101 H499 V83 H534 V101 H569 V83 H604 V101 H639 V83 H674 V101 H709 V83 H744 V101 H779 V83 H814 V101 H849 V83 H884 V101 H884" fill="none" stroke="#90bfb8" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="134">sample_valid</text><path d="M184 120 H884" fill="none" stroke="#7cede0" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="171">sample_ready</text><path d="M184 157 H289 V175 H744 V157 H884 V175 H884" fill="none" stroke="#ffce70" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="208">mean_valid</text><path d="M184 194 H884 V212 H884" fill="none" stroke="#7cede0" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="245">mean_ready</text><path d="M184 249 H744 V231 H884" fill="none" stroke="#ffce70" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="282">push</text><path d="M184 286 H289 V286 H744 V268 H779 V286 H884" fill="none" stroke="#7cede0" stroke-width="3" stroke-linejoin="round"/>
+<text x="24" y="319">pop</text><path d="M184 323 H744 V305 H884 V323 H884" fill="none" stroke="#7cede0" stroke-width="3" stroke-linejoin="round"/>
+</g></svg>
