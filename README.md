@@ -1,5 +1,7 @@
 # VLSI Design Lab · Shivansh Bagri
 
+[![RTL verification](https://github.com/shivanshbagri/vlsi-design-lab/actions/workflows/rtl.yml/badge.svg)](https://github.com/shivanshbagri/vlsi-design-lab/actions/workflows/rtl.yml)
+
 Two small SystemVerilog designs explore the same question. How do you turn a stream of sensor readings into a reliable summary when the reader can stall?
 
 [Processor](rtl/rv32_sensor.sv) · [Averaging FIFO](rtl/field_queue.sv) · [Verification notes](docs/verification.md) · [Academic projects](docs/projects.md) · [GitHub profile](https://github.com/shivanshbagri)
@@ -19,6 +21,14 @@ make synth                # Optional, requires Yosys
 | --- | --- | --- |
 | [RV32 sensor core](rtl/rv32_sensor.sv) | A short program loads four words, sums them, shifts right by two and stores the result. | 4 loads, 1 store, mean 550 |
 | [Field queue](rtl/field_queue.sv) | Four 12-bit samples become one result. A four-entry FIFO absorbs stalls. | 768 results compared against a reference model |
+
+The [verification workflow](.github/workflows/rtl.yml) runs both testbenches, Verilator lint and Yosys synthesis on Ubuntu 24.04. To reproduce the tool setup locally on Ubuntu, run
+
+```sh
+sudo apt-get update
+sudo apt-get install -y make iverilog verilator yosys
+make test && make lint && make synth
+```
 
 ## What happens when the reader stops?
 
